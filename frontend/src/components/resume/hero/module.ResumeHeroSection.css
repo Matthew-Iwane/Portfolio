@@ -47,11 +47,11 @@
 }
 
 .resume-heading span {
-    color: #f15858;
+    color: var(--accent);
 }
 
 .resume-subheading span{
-    color: red;
+    color: var(--accent);
 }
 
 .code-thinker-image {

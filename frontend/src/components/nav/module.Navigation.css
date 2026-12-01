@@ -42,8 +42,8 @@
 }
 
 .nav-items a.active {
-    border: 1px solid #646cff;
-    color: #646cff;
+    border: 1px solid var(--accent);
+    color: var(--accent);
 }
 
 
@@ -79,7 +79,7 @@
     
     z-index: 1;
 
-    background-color: rgb(168, 61, 61);
+    background-color: var(--accent-strong);
 }
 
 .sidebar-nav-items {

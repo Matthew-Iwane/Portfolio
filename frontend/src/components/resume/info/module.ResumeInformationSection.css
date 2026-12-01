@@ -37,7 +37,7 @@
 }
 
 .resume-page-section p span:nth-child(2){
-    color: red;
+    color: var(--accent);
 }
 
 .resume-page-section p span:nth-child(3){
@@ -74,7 +74,7 @@
 
     box-shadow: 10px 10px 10px rgb(141, 141, 141);
     
-    background-color: rgb(197, 82, 82);
+    background-color: var(--accent-strong);
     color: white;
 
     padding: 1em 2em;

@@ -31,7 +31,7 @@
 
 /* Accent Text Styling */
 .accent-text {
-  color: rgb(250, 82, 82);
+  color: var(--accent);
   font-style: italic;
 }
 
@@ -45,7 +45,7 @@
 }
 
 .work-hero-subtitle em {
-  color: rgb(250, 82, 82);
+  color: var(--accent);
   font-style: italic;
   font-weight: 500;
 }
@@ -63,7 +63,7 @@
   width: 24px;
   height: 40px;
   margin: 0 auto 10px;
-  border: 2px solid rgb(250, 82, 82);
+  border: 2px solid var(--accent);
   border-radius: 20px;
   position: relative;
 }
@@ -75,7 +75,7 @@
   width: 4px;
   height: 4px;
   margin-left: -2px;
-  background: rgb(250, 82, 82);
+  background: var(--accent);
   border-radius: 50%;
   animation: scrollAnimation 2s infinite;
 }
@@ -120,7 +120,7 @@
 
 .progress-bar-fill {
   width: 100%;
-  background: #dc3545;
+  background: var(--accent);
   border-radius: 3px;
   transition: height 0.3s ease;
 }
@@ -175,7 +175,7 @@
   width: 20px;
   height: 20px;
   background: white;
-  border: 3px solid #dc3545;
+  border: 3px solid var(--accent);
   border-radius: 50%;
   z-index: 3;
   display: flex;
@@ -187,7 +187,7 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #dc3545;
+  background: var(--accent);
   transition: all 0.3s ease;
 }
 
@@ -213,7 +213,7 @@
   left: 0;
   width: 3px;
   height: 100%;
-  background: rgb(250, 82, 82);
+  background: var(--accent);
 }
 
 .timeline-content {
@@ -231,7 +231,7 @@
 }
 
 .timeline-period {
-  color: rgb(250, 82, 82);
+  color: var(--accent);
   font-size: 0.9rem;
   font-weight: 600;
   font-style: italic;
@@ -273,7 +273,7 @@
   padding: 15px;
   border-radius: 6px;
   margin-bottom: 20px;
-  border-left: 3px solid rgb(250, 82, 82);
+  border-left: 3px solid var(--accent);
 }
 
 .detail-title {
@@ -286,7 +286,7 @@
 }
 
 .detail-title .accent-text {
-  color: rgb(250, 82, 82);
+  color: var(--accent);
   font-style: normal;
 }
 
@@ -319,9 +319,9 @@
 }
 
 .tech-badge {
-  color: rgb(250, 82, 82);
+  color: var(--accent);
   padding: 5px 12px;
-  border: 1px solid rgb(250, 82, 82);
+  border: 1px solid var(--accent);
   border-radius: 4px;
   font-size: 0.85rem;
   font-weight: 500;
@@ -331,7 +331,7 @@
 }
 
 .tech-badge:hover {
-  background: rgb(250, 82, 82);
+  background: var(--accent);
   color: white;
 }
 
@@ -351,7 +351,7 @@
 }
 
 .highlights-title em {
-  color: rgb(250, 82, 82);
+  color: var(--accent);
   font-style: italic;
   text-transform: none;
 }
@@ -369,7 +369,7 @@
   width: 4px;
   height: 4px;
   border-radius: 50%;
-  background: rgb(250, 82, 82);
+  background: var(--accent);
   margin-right: 10px;
   flex-shrink: 0;
 }
@@ -389,7 +389,7 @@
 }
 
 .timeline-end p em {
-  color: rgb(250, 82, 82);
+  color: var(--accent);
 }
 
 /* Responsive Design */

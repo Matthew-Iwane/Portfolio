@@ -59,7 +59,7 @@
 
 .degree {
     padding-left: 1em;
-    border-left: 3px solid rgb(197, 82, 82);
+    border-left: 3px solid var(--accent-strong);
 }
 
 .degree + .degree {
@@ -96,8 +96,8 @@
 
     border-radius: 100px;
 
-    color: rgb(197, 82, 82);
-    background-color: rgba(197, 82, 82, 0.1);
+    color: var(--accent-strong);
+    background-color: var(--accent-soft);
 }
 
 .bu-img-container {
@@ -186,7 +186,7 @@
         text-align: center;
 
         border-left: none;
-        border-top: 3px solid rgb(197, 82, 82);
+        border-top: 3px solid var(--accent-strong);
     }
 
     .degree h2 {

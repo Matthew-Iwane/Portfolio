@@ -33,7 +33,7 @@
 }
 
 .heading h1 span {
-    color: #f15858;
+    color: var(--accent);
 }
 
 .subheading {
@@ -41,7 +41,7 @@
 }
 
 .subheading span {
-    color: rgb(250, 82, 82);
+    color: var(--accent);
 }
 
 .hero-image {

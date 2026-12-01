@@ -11,7 +11,7 @@
     height: 160px;
     width: 160px;
     border: 26px solid rgba(0, 0, 0, 0);
-    border-top: 26px solid #f15858;
+    border-top: 26px solid var(--accent);
     border-radius: 50%;
 
     animation: loader .6s linear infinite;

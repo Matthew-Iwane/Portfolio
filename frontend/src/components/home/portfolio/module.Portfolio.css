@@ -21,7 +21,7 @@
 }
 
 #tab-text {
-    color: red;
+    color: var(--accent);
 }
 
 #cards-text {

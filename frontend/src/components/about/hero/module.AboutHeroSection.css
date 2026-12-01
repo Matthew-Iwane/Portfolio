@@ -35,7 +35,7 @@
 }
 .about-header span:nth-child(2) {
     font-style: italic;
-    color: red;
+    color: var(--accent);
 }
 .about-header span:nth-child(3) {
     text-decoration: underline;

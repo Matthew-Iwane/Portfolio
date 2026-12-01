@@ -11,6 +11,19 @@
 }
 
 :root {
+  /* Design tokens */
+  --accent: #f15858;
+  --accent-strong: #c55252;
+  --accent-soft: rgba(197, 82, 82, 0.1);
+  --text: #1f2937;
+  --text-muted: #6b7280;
+  --surface: #ffffff;
+  --surface-alt: #f7f7f8;
+  --border: #e5e7eb;
+
+  color: var(--text);
+  background-color: var(--surface);
+
   line-height: 1.5;
   font-weight: 400;
 
@@ -37,19 +50,6 @@ a {
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
 }
 
 /* Placeholder shown while a lazily loaded page chunk downloads */
