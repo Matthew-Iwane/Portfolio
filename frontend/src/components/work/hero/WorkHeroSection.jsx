@@ -171,14 +171,7 @@ const WorkHeroSection = () => {
               </motion.div>
 
               {/* Timeline Card */}
-              <motion.div 
-                className="timeline-card"
-                whileHover={{ 
-                  y: -5,
-                  boxShadow: "0 20px 40px rgba(0, 0, 0, 0.12)"
-                }}
-                transition={{ type: "spring", stiffness: 300 }}
-              >
+              <div className="timeline-card">
                 <div className="card-accent" />
                 
                 <div className="timeline-content">
@@ -202,13 +195,9 @@ const WorkHeroSection = () => {
                     <h5 className="tech-title">Technologies</h5>
                     <div className="tech-grid">
                       {experience.technologies.map((tech) => (
-                        <motion.span 
-                          key={tech} 
-                          className="tech-badge"
-                          whileHover={{ scale: 1.05 }}
-                        >
+                        <span key={tech} className="tech-badge">
                           {tech}
-                        </motion.span>
+                        </span>
                       ))}
                     </div>
                   </div>
@@ -230,7 +219,7 @@ const WorkHeroSection = () => {
                     ))}
                   </div>
                 </div>
-              </motion.div>
+              </div>
             </motion.div>
           ))}
 

@@ -172,7 +172,8 @@
 .timeline-node {
   position: absolute;
   left: 50%;
-  transform: translateX(-50%);
+  /* centered with margin, since framer-motion owns this element's transform */
+  margin-left: -10px;
   width: 20px;
   height: 20px;
   background: white;
@@ -189,7 +190,7 @@
   height: 8px;
   border-radius: 50%;
   background: var(--accent);
-  transition: all 0.3s ease;
+  transition: transform 0.3s ease;
 }
 
 .timeline-item:hover .node-inner {
@@ -205,7 +206,12 @@
   position: relative;
   overflow: hidden;
   width: 100%;
-  transition: all 0.3s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.timeline-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
 }
 
 .card-accent {
@@ -326,14 +332,15 @@
   border-radius: 4px;
   font-size: 0.85rem;
   font-weight: 500;
-  cursor: pointer;
-  transition: all 0.2s ease;
+  cursor: default;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
   background: white;
 }
 
 .tech-badge:hover {
   background: var(--accent);
   color: white;
+  transform: scale(1.05);
 }
 
 /* Highlights */
@@ -359,7 +366,7 @@
 
 .highlight-item {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   color: #495057;
   font-size: 0.9rem;
   margin-bottom: 8px;
@@ -372,6 +379,8 @@
   border-radius: 50%;
   background: var(--accent);
   margin-right: 10px;
+  /* line up with the first line of text when a highlight wraps */
+  margin-top: 0.6em;
   flex-shrink: 0;
 }
 
