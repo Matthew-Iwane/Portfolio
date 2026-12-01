@@ -5,10 +5,6 @@ import Experience from "./experience/Experience";
 // React
 import { useState, useEffect } from "react"
 
-// Firebase
-import { collection, getDocs, orderBy, query } from "firebase/firestore";
-import { db } from "./../../../../firebase.config.js"
-
 // CSS
 import "./module.Portfolio.css"
 
@@ -43,6 +39,12 @@ const Portfolio = () => {
         const fetchData = async () => {
           setLoadingProjects(true)
           try {
+            // load firebase on demand so it doesn't block the initial render
+            const [{ collection, getDocs, orderBy, query }, { db }] = await Promise.all([
+              import("firebase/firestore"),
+              import("./../../../../firebase.config.js"),
+            ]);
+
             const projectsQuery = query(
               collection(db, "projects"),
               orderBy("order", "asc")
