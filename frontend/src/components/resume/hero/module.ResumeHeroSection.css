@@ -62,18 +62,21 @@
 
 #thinking-emoji {
     position: absolute;
+    left: 0;
     opacity: 0;
     width: 100px;
     height: 100px;
 
     z-index: -1;
+    pointer-events: none;
+
+    /* --cursor-x is set from JS; transform avoids layout work on mousemove */
+    transform: translate(calc(var(--cursor-x, 50vw) - 50%), -110%);
+    transition: opacity 0.2s ease;
 }
-
-
 
 .resume-heading:hover #thinking-emoji{
     opacity: 1;
-    transform: translate(-50%, -110%);
 }
 
 /* Media Queries */

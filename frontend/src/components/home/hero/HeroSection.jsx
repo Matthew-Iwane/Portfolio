@@ -11,28 +11,26 @@ import "../../shared/module.Shared.css"
 
 import { motion } from "framer-motion"
 
-import { useState } from "react";
 import gif from "../../../assets/gifs/dance.gif"
+import { useCursorFollow } from "../../../hooks/useCursorFollow";
 
 const HeroSection = () => {
-  const [cursorCoord, setCursorCoord] = useState({ left: 0 })
-
-  function handleMouseMove(e) {
-    setCursorCoord({ left: e.clientX })
-  }
+  const cursor = useCursorFollow()
 
   return (
     <div className="hero-section">
       <div className="hero-container">
         <div className="heading-container">
-          <div className="heading" >
-            <h1 className="hero-header" onMouseMove={handleMouseMove}>I&#8217;m <span >Matthew</span> &#128512;</h1>
-            <img
-              src={gif}
-              alt="dancing marshmallow guy"
-              id="dancing-marshmallow-gif"
-              style={{ left: `${cursorCoord.left}px` }}
-            />
+          <div className="heading" ref={cursor.ref}>
+            <h1 className="hero-header" onMouseMove={cursor.onMouseMove}>I&#8217;m <span >Matthew</span> &#128512;</h1>
+            {cursor.active && (
+              <img
+                src={gif}
+                alt=""
+                id="dancing-marshmallow-gif"
+                decoding="async"
+              />
+            )}
           </div>
           <div className="subheading">
             <p>

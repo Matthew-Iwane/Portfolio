@@ -13,29 +13,28 @@ import { FaLinkedinIn } from "react-icons/fa";
 import { PiGithubLogoFill } from "react-icons/pi";
 import { IoMdMail } from "react-icons/io";
 
-// React Imports
-import { useState } from "react";
+// Hooks
+import { useCursorFollow } from "../../../hooks/useCursorFollow";
 
 // Images
 import code_thinking from "../../../assets/code_thinking.svg"
 
 const ResumeHeroSection = () => {
-    const [cursorCoord, setCursorCoord] = useState({ left: 0 })
+    const cursor = useCursorFollow()
 
-    function handleMouseMove(e) {
-      setCursorCoord({ left: e.clientX })
-    }
     return (
         <div className="resume-hero-section">
             <div className="resume-hero-container">
                 <div className="heading-container">
-                    <div className="resume-heading" onMouseMove={handleMouseMove}>
-                        <img
-                            src={look_gif}
-                            alt="dancing marshmallow guy"
-                            id="thinking-emoji"
-                            style={{ left: `${cursorCoord.left}px` }}
-                        />
+                    <div className="resume-heading" ref={cursor.ref} onMouseMove={cursor.onMouseMove}>
+                        {cursor.active && (
+                            <img
+                                src={look_gif}
+                                alt=""
+                                id="thinking-emoji"
+                                decoding="async"
+                            />
+                        )}
                         <h1>Resume & <span>Skills</span></h1>
                     </div>
                     <div className="resume-subheading">

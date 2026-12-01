@@ -79,16 +79,21 @@
 
 #dancing-marshmallow-gif {
     position: absolute;
+    left: 0;
     opacity: 0;
     width: 160px;
     height: 160px;
 
     z-index: -1;
+    pointer-events: none;
+
+    /* --cursor-x is set from JS; transform avoids layout work on mousemove */
+    transform: translate(calc(var(--cursor-x, 50vw) - 50%), -120%);
+    transition: opacity 0.2s ease;
 }
 
 .heading:hover #dancing-marshmallow-gif{
     opacity: 1;
-    transform: translate(-50%, -120%);
 }
 
 /* Media Queries */
