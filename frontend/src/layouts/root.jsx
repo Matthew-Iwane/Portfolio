@@ -1,5 +1,7 @@
+import { Suspense } from 'react'
 import { Outlet } from 'react-router-dom'
-import { Navigation } from '../components/nav/Navigation' 
+import { Navigation } from '../components/nav/Navigation'
+import Loader from '../components/shared/loader/Loader'
 
 const Root = () => {
   return (
@@ -8,7 +10,9 @@ const Root = () => {
         <Navigation />
       </header>
       <main>
-        <Outlet />
+        <Suspense fallback={<div className="page-loader"><Loader /></div>}>
+          <Outlet />
+        </Suspense>
       </main>
     </div>
   )
