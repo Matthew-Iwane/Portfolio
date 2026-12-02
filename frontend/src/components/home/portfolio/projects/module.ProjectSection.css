@@ -22,7 +22,12 @@
     box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
     border: 1px solid rgba(0, 0, 0, 0.20);
     cursor: pointer;
-    will-change: transform;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.project-card:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
 }
 
 .card-img-wrapper {
@@ -41,7 +46,8 @@
 }
 
 .project-card:hover {
-    border: 1px solid rgba(0, 0, 0, 0.30);
+    border-color: rgba(0, 0, 0, 0.30);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.15);
 }
 
 .project-card:hover .card-img {

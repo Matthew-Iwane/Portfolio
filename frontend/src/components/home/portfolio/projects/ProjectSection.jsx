@@ -57,6 +57,14 @@ const ProjectSection = ({ data, loader }) => {
     return () => window.removeEventListener("keydown", handleKeyDown)
   }, [])
 
+  // keep the page behind the modal from scrolling while a project is open
+  useEffect(() => {
+    if (!selectedId) return
+    const previous = document.body.style.overflow
+    document.body.style.overflow = "hidden"
+    return () => { document.body.style.overflow = previous }
+  }, [selectedId])
+
   if (loader) return <div className="projects-container"><Loader /></div>
 
   return (
@@ -73,17 +81,28 @@ const ProjectSection = ({ data, loader }) => {
               viewport={{ once: true }}
               custom={index}
               onClick={() => setSelectedId(p.id)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault()
+                  setSelectedId(p.id)
+                }
+              }}
+              role="button"
+              tabIndex={0}
+              aria-label={`Open details for ${p.name}`}
               style={{
                 opacity: selectedId === p.id ? 0 : 1,
                 pointerEvents: selectedId === p.id ? "none" : "auto",
               }}
-              whileHover={{ y: -6, boxShadow: "0 12px 36px rgba(0,0,0,0.15)", transition: { duration: 0.2 } }}
+              whileHover={{ y: -6, transition: { duration: 0.2 } }}
             >
               <div className="card-img-wrapper">
                 <img
                   className="card-img"
                   src={getImageSrc[p.name] || coming_soon}
                   alt={p.name}
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
               <div className="card-body">
@@ -116,6 +135,9 @@ const ProjectSection = ({ data, loader }) => {
               <motion.div
                 layoutId={`card-${selectedId}`}
                 className="card-expanded"
+                role="dialog"
+                aria-modal="true"
+                aria-label={selectedProject.name}
               >
                 <button
                   className="card-close-btn"
