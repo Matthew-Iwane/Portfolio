@@ -1,4 +1,4 @@
-import bu_emblem_circle from "../../../assets/pfp/bu_emblem_circle.png"
+import bu_emblem_circle from "../../../assets/pfp/bu_emblem_circle.webp"
 
 // CSS
 import "./module.School.css"

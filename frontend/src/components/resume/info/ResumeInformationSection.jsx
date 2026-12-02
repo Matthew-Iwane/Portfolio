@@ -1,5 +1,5 @@
 import "./module.ResumeInformationSection.css"
-import resume from "../../../assets/resume.png"
+import resume from "../../../assets/resume.webp"
 import resume_pdf from "../../../assets/resume_pdf.pdf"
 import { BsArrowUpRight } from "react-icons/bs";
 
@@ -7,8 +7,8 @@ import { BsArrowUpRight } from "react-icons/bs";
 import { motion } from "framer-motion"
 
 // Certifications
-import meta from "../../../assets/certifications/meta-cert.png"
-import deeplearningai from "../../../assets/certifications/dlai.png"
+import meta from "../../../assets/certifications/meta-cert.webp"
+import deeplearningai from "../../../assets/certifications/dlai.webp"
 
 const ResumeInformationSection = () => {
     return (

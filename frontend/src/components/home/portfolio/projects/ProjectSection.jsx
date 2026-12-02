@@ -11,15 +11,15 @@ import "./module.ProjectSection.css";
 import Loader from "../../../shared/loader/Loader";
 
 // Project Images
-import bu_course_search from "../../../../assets/projects/bu_course_search/bu-course-search.png"
-import exercise_tracker from "../../../../assets/projects/exercise_tracker/exercise-tracker.png"
-import art_book_collective from "../../../../assets/projects/spark/art-book-collective.png"
-import little_lemon from "../../../../assets/projects/little_lemon/little_lemon_hero.png"
-import job_board from "../../../../assets/projects/job_board/splangoJobs.png"
-import ei5 from "../../../../assets/projects/ei5/ei5.png"
-import ii5 from "../../../../assets/projects/ii-5/ii5.png"
-import aimlabz from "../../../../assets/projects/aimlabz/aimlabz.png"
-import coming_soon from "../../../../assets/projects/coming_soon.jpg"
+import bu_course_search from "../../../../assets/projects/bu_course_search/bu-course-search.webp"
+import exercise_tracker from "../../../../assets/projects/exercise_tracker/exercise-tracker.webp"
+import art_book_collective from "../../../../assets/projects/spark/art-book-collective.webp"
+import little_lemon from "../../../../assets/projects/little_lemon/little_lemon_hero.webp"
+import job_board from "../../../../assets/projects/job_board/splangoJobs.webp"
+import ei5 from "../../../../assets/projects/ei5/ei5.webp"
+import ii5 from "../../../../assets/projects/ii-5/ii5.webp"
+import aimlabz from "../../../../assets/projects/aimlabz/aimlabz.webp"
+import coming_soon from "../../../../assets/projects/coming_soon.webp"
 
 const getImageSrc = {
   "ei5.jp": ei5,
