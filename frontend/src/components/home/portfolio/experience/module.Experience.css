@@ -34,7 +34,7 @@
     border-radius: 10px; /* Medium radius */
 
     overflow: hidden;
-    box-shadow: 3px 3px 4px 3px rgba(0, 0, 0, 0.2); /* Medium shadow */
+    box-shadow: var(--shadow-sm);
     
     /* Add aspect ratio to keep cards square */
     aspect-ratio: 1/1;

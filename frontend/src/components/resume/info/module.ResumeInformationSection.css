@@ -63,7 +63,7 @@
 #resume {
     border: 1px solid rgb(226, 226, 226);
     border-radius: 12px;
-    box-shadow: 10px 10px 10px rgb(141, 141, 141);
+    box-shadow: var(--shadow-md);
 
     height: 540px;
     width: 400px;
@@ -72,7 +72,7 @@
 #resume-button {
     border-radius: 8px;
 
-    box-shadow: 10px 10px 10px rgb(141, 141, 141);
+    box-shadow: var(--shadow-md);
     
     background-color: var(--accent-strong);
     color: white;
@@ -144,7 +144,7 @@
     overflow: hidden;
 
     padding-bottom: 1em;
-    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.250);
+    box-shadow: var(--shadow-sm);
 
     cursor: pointer;
 }
@@ -186,7 +186,7 @@
     border-radius: 4px;
     
     padding: 1.5em;
-    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.250);
+    box-shadow: var(--shadow-sm);
 }
 
 .additional-cert-img {
