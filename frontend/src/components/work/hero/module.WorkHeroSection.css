@@ -50,61 +50,6 @@
   font-weight: 500;
 }
 
-/* Scroll Indicator */
-.scroll-indicator {
-  position: absolute;
-  bottom: 40px;
-  left: 50%;
-  transform: translateX(-50%);
-  text-align: center;
-}
-
-.scroll-down {
-  width: 24px;
-  height: 40px;
-  margin: 0 auto 10px;
-  border: 2px solid var(--accent);
-  border-radius: 20px;
-  position: relative;
-}
-
-.scroll-down span {
-  position: absolute;
-  top: 6px;
-  left: 50%;
-  width: 4px;
-  height: 4px;
-  margin-left: -2px;
-  background: var(--accent);
-  border-radius: 50%;
-  animation: scrollAnimation 2s infinite;
-}
-
-@keyframes scrollAnimation {
-  0% {
-    transform: translateY(0);
-    opacity: 0;
-  }
-  40% {
-    opacity: 1;
-  }
-  80% {
-    transform: translateY(18px);
-    opacity: 0;
-  }
-  100% {
-    opacity: 0;
-  }
-}
-
-.scroll-indicator p {
-  color: #6c757d;
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  font-style: italic;
-}
-
 /* Progress Bar - More Visible */
 .progress-bar-container {
   position: fixed;
@@ -206,12 +151,6 @@
   position: relative;
   overflow: hidden;
   width: 100%;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.timeline-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
 }
 
 .card-accent {

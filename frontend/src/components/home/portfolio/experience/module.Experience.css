@@ -4,7 +4,7 @@
     align-items: center;
     flex-direction: column;
 
-    width: 50%;
+    width: var(--portfolio-width, 50%);
     height: auto;
 
     padding-bottom: 4em;
@@ -12,10 +12,11 @@
 
 .experience-cards-container {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); /* Increased to 130px */
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
     align-items: center;
-    grid-gap: 1em; /* Back to original gap */
-    padding: 1em;
+    grid-gap: 1em;
+    padding: 1em 0;
+    width: 100%;
 }
 
 .experience-card {
@@ -51,22 +52,14 @@
 
 /* Media Queries */
 @media screen and (max-width: 1210px) {
-    .experience-container {
-        width: 60%;
-    }
-    
     .experience-cards-container {
-        grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); /* Slightly smaller on tablets */
+        grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
     }
 }
 
 @media screen and (max-width: 768px) {
-    .experience-container {
-        width: 80%;
-    }
-    
     .experience-cards-container {
-        grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); /* Smaller for mobile */
+        grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
         grid-gap: 0.8em;
     }
 }

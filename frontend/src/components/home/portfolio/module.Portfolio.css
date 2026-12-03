@@ -1,4 +1,7 @@
 .portfolio-section {
+    /* shared width for the tab bar and both tab panels so they line up */
+    --portfolio-width: 50%;
+
     background-color: rgba(224, 224, 224, 0.336);
     width: 100%;
 
@@ -29,7 +32,7 @@
 }
 
 .portfolio-buttons {
-    width: 50%;
+    width: var(--portfolio-width);
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 0.4em;
@@ -87,6 +90,16 @@
     color: var(--text);
 }
 
+/* Tab content */
+.portfolio-panel {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 /* Media Queries */
 @media screen and (max-width: 1440px) {
     .portfolio-buttons button {
@@ -95,8 +108,8 @@
 }
 
 @media screen and (max-width: 1000px) {
-    .portfolio-buttons {
-        width: 75%;
+    .portfolio-section {
+        --portfolio-width: 75%;
     }
     .portfolio-buttons button {
         font-size: 18px;
@@ -108,8 +121,8 @@
         font-size: 18px;
     }
 
-    .portfolio-buttons {
-        width: 85%;
+    .portfolio-section {
+        --portfolio-width: 85%;
     }
     .portfolio-buttons button {
         font-size: 16px;
@@ -127,8 +140,8 @@
         font-size: 12px;
     }
 
-    .portfolio-buttons {
-        width: 90%;
+    .portfolio-section {
+        --portfolio-width: 90%;
     }
     .portfolio-buttons button {
         font-size: 14px;

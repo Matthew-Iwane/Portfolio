@@ -100,8 +100,11 @@ const Portfolio = () => {
                     </button>
                 ))}
             </div>
-            {activeTab === "projects" && <Projects data={projectData} loader={loadingProjects}/>}
-            {activeTab === "experience" && <Experience images={experienceImages}/>}
+            {/* min-height keeps the page from shrinking (and the browser from jumping the scroll) when tabs swap */}
+            <div className="portfolio-panel">
+                {activeTab === "projects" && <Projects data={projectData} loader={loadingProjects}/>}
+                {activeTab === "experience" && <Experience images={experienceImages}/>}
+            </div>
         </div>
     )
 }

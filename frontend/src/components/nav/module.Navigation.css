@@ -52,9 +52,9 @@
 }
 
 .nav-items a.active {
-    border-color: var(--accent);
-    background-color: var(--accent-soft);
-    color: var(--accent-strong);
+    border-color: #646cff;
+    background-color: rgba(100, 108, 255, 0.08);
+    color: #646cff;
 }
 
 .nav-items a:focus-visible,

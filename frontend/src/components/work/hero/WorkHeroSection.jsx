@@ -94,44 +94,18 @@ const WorkHeroSection = () => {
   return (
     <div className="work-page-wrapper">
       {/* Simplified Hero Section */}
-      <motion.div 
-        className="work-hero-section"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.8 }}
-      >
+      <div className="work-hero-section">
         <div className="work-hero-content">
-          <motion.h1 
-            className="work-hero-title"
-            initial={{ y: -30, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-          >
+          <h1 className="work-hero-title">
             My <span className="accent-text">Professional</span> Journey
-          </motion.h1>
-          <motion.p 
-            className="work-hero-subtitle"
-            initial={{ y: 30, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ duration: 0.6, delay: 0.4 }}
-          >
-            Below is a timeline with more information <em>beyond my resume</em>. 
-            It highlights my key roles, technologies used, the impact I&apos;ve made, and 
+          </h1>
+          <p className="work-hero-subtitle">
+            Below is a timeline with more information <em>beyond my resume</em>.
+            It highlights my key roles, technologies used, the impact I&apos;ve made, and
             most importantly, what I&apos;ve learned along the way.
-          </motion.p>
-          <motion.div 
-            className="scroll-indicator"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.6, delay: 0.8 }}
-          >
-            <div className="scroll-down">
-              <span></span>
-            </div>
-            <p>Scroll to explore</p>
-          </motion.div>
+          </p>
         </div>
-      </motion.div>
+      </div>
 
       {/* Progress Bar */}
       <div className="progress-bar-container">
