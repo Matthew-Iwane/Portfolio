@@ -61,3 +61,18 @@ h1 {
   display: grid;
   place-items: center;
 }
+
+/* Calm infinite CSS animations (bouncing arrow, rotating emblem, etc.) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

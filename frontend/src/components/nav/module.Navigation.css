@@ -19,31 +19,61 @@
 
 .logo {
     text-decoration: none;
-    color: black;
+    color: var(--text);
+    line-height: 1.2;
+}
+
+.logo span {
+    font-size: 0.85em;
+    font-weight: 400;
+    color: var(--text-muted);
 }
 
 .nav-items {
     display: flex;
-    gap: 1em;
+    gap: 0.75em;
 }
 
 .nav-items a {
-    border: 1px solid black;
-    border-radius: 8px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
 
-    color: black;
+    color: var(--text);
 
-    padding: 1em 2em;
+    padding: 0.7em 1.6em;
+
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
 .nav-items a:hover {
-    background-color: rgba(0, 0, 0, 0.062);
-    color: black;
+    background-color: var(--surface-alt);
+    border-color: #d1d5db;
+    color: var(--text);
 }
 
 .nav-items a.active {
-    border: 1px solid var(--accent);
-    color: var(--accent);
+    border-color: var(--accent);
+    background-color: var(--accent-soft);
+    color: var(--accent-strong);
+}
+
+.nav-items a:focus-visible,
+.logo:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* Icon buttons for opening / closing the mobile menu */
+.menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
 }
 
 

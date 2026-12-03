@@ -3,70 +3,95 @@
     width: 100%;
 
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
     flex: 1;
 
-    background-color: rgb(250, 250, 250);
-    border-radius: 8px;
+    /* reset native button styles */
+    font: inherit;
+    color: inherit;
+    text-align: left;
+
+    background-color: var(--surface);
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--border);
+    box-shadow: var(--shadow-md);
 
     cursor: pointer;
 
-    box-shadow: var(--shadow-md);
-    border: 1px solid rgba(201, 201, 201, 0.568);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
 
     -webkit-user-select: none;
     -ms-user-select: none;
     user-select: none;
-    /* margin: 1em; */
+}
+
+.about-card:hover {
+    border-left-color: var(--accent);
+}
+
+.about-card:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.about-card.is-answer {
+    border-left-color: var(--accent);
+    background-color: #fffafa;
 }
 
 .about-card > * {
-    margin: 2em;
-}
-
-.about-card h1 {
-    font-size: 28px;
+    margin: 1.6em 2em;
 }
 
 .about-card p {
-    font-size: 24px;
+    font-size: 20px;
 }
-
-/* Answer Side */
 
 /* Question Side */
 .question {
-    font-weight: bold;
+    font-weight: 600;
+}
+
+.about-card-hint {
+    display: block;
+    margin-top: 0.4em;
+
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+/* Answer Side */
+.answer {
+    line-height: 1.7;
 }
 
 /* Media Queries */
 @media screen and (max-width: 740px) {
-    .about-card h1 {
-        font-size: 24px;
-    }
-    
-    .about-card p {
-        font-size: 20px;
-    }
-}
-
-@media screen and (max-width: 580px) {
-    .about-card h1 {
-        font-size: 20px;
-    }
-    
     .about-card p {
         font-size: 18px;
     }
 }
 
-@media screen and (max-width: 480px) {
-    .about-card h1 {
-        font-size: 12px;
-    }
-    
+@media screen and (max-width: 580px) {
     .about-card p {
-        font-size: 12px;
+        font-size: 16px;
+    }
+
+    .about-card > * {
+        margin: 1.2em 1.4em;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .about-card p {
+        font-size: 14px;
+    }
+
+    .about-card-hint {
+        font-size: 11px;
     }
 }

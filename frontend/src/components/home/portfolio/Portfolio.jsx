@@ -8,6 +8,14 @@ import { useState, useEffect } from "react"
 // CSS
 import "./module.Portfolio.css"
 
+// Framer Motion
+import { motion } from "framer-motion"
+
+const tabs = [
+    { id: "projects", label: "Projects \u{1F680}" },
+    { id: "experience", label: "Experience \u{1F4BB}" },
+];
+
 const experienceImages = [
     '/images/experience/aws.png',
     '/images/experience/bootstrap.png',
@@ -30,8 +38,6 @@ const experienceImages = [
 const Portfolio = () => {
     const [activeTab, setActiveTab] = useState("projects");
     const [projectData, setProjectData] = useState([]);
-    const handleProjectsClick = () => setActiveTab("projects")
-    const handleExperienceClick = () => setActiveTab("experience")
 
     const [loadingProjects, setLoadingProjects] = useState(true);
 
@@ -73,9 +79,26 @@ const Portfolio = () => {
     return (
         <div className="portfolio-section" id="portfolio-section">
             <div id="btn-text"><span id="click-text">Click</span> on a <span id="tab-text">tab below</span> to change the <span id="cards-text">cards</span></div>
-            <div className="portfolio-buttons">
-                <button onClick={handleProjectsClick} className={activeTab === "projects" ? "tab-active" : "not-active"}>Projects &#128640;</button>
-                <button onClick={handleExperienceClick} className={activeTab === "experience" ? "tab-active" : "not-active"}>Experience &#128187;</button>
+            <div className="portfolio-buttons" role="tablist">
+                {tabs.map(({ id, label }) => (
+                    <button
+                        key={id}
+                        type="button"
+                        role="tab"
+                        aria-selected={activeTab === id}
+                        onClick={() => setActiveTab(id)}
+                        className={activeTab === id ? "tab-active" : "not-active"}
+                    >
+                        {activeTab === id && (
+                            <motion.span
+                                layoutId="portfolio-tab-pill"
+                                className="tab-pill"
+                                transition={{ type: "spring", stiffness: 500, damping: 40 }}
+                            />
+                        )}
+                        <span className="tab-label">{label}</span>
+                    </button>
+                ))}
             </div>
             {activeTab === "projects" && <Projects data={projectData} loader={loadingProjects}/>}
             {activeTab === "experience" && <Experience images={experienceImages}/>}

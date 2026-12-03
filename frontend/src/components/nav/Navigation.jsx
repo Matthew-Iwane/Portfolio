@@ -47,7 +47,7 @@ export const Navigation = () => {
           <h3>Matthew Iwane</h3>
           <span>Developer</span>
         </NavLink>
-        <nav className="nav-items">
+        <nav className="nav-items" aria-label="Main">
           <NavLink to="/">Home</NavLink>
           <NavLink to="/resume">Resume</NavLink>
           <NavLink to="/about">About</NavLink>
@@ -62,18 +62,27 @@ export const Navigation = () => {
           <div className="sidebar-nav-container">
             <div className="hamburger-menu-button-div">
               {!isOpen && (
-                <RxHamburgerMenu
+                <button
+                  type="button"
+                  className="menu-toggle"
                   onClick={handleClick}
-                  className="hamburger-menu-button"
-                />
+                  aria-label="Open menu"
+                  aria-expanded={isOpen}
+                >
+                  <RxHamburgerMenu className="hamburger-menu-button" />
+                </button>
               )}
             </div>
             <motion.div className="sidebar-nav background" variants={sidebar}>
               {isOpen && (
-                <RxCross1
+                <button
+                  type="button"
+                  className="menu-toggle hamburger-menu-button-cross"
                   onClick={handleClick}
-                  className="hamburger-menu-button-cross"
-                />
+                  aria-label="Close menu"
+                >
+                  <RxCross1 size="100%" />
+                </button>
               )}
               <div className="sidebar-nav-items">
                 <NavLink onClick={handleClick} to="/">

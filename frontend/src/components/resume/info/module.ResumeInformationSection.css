@@ -70,12 +70,16 @@
 }
 
 #resume-button {
-    border-radius: 8px;
+    border-radius: 999px;
 
     box-shadow: var(--shadow-md);
     
     background-color: var(--accent-strong);
     color: white;
+    text-decoration: none;
+    gap: 0.5em;
+
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
 
     padding: 1em 2em;
 
@@ -89,6 +93,16 @@
     align-items: center;
 
     width: 100%;
+}
+
+#resume-button:hover {
+    background-color: var(--accent);
+    box-shadow: 0 6px 20px rgba(197, 82, 82, 0.35);
+}
+
+#resume-button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
 }
 
 .resume-text-container p {

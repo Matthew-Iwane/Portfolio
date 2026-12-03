@@ -15,10 +15,11 @@ const AboutCard = ({ question, answer }) => {
     }
 
     return (
-        <motion.div 
-            onClick={handleClick} 
-            className="about-card"
-            // whileHover={{ scale: 1.1 }} 
+        <motion.button
+            type="button"
+            onClick={handleClick}
+            className={`about-card ${isFlipped ? "is-answer" : ""}`}
+            aria-expanded={isFlipped}
             layout
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -30,9 +31,12 @@ const AboutCard = ({ question, answer }) => {
             {isFlipped ? (
                 <p className="answer">{answer}</p>
             ) : (
-                <p className="question">{question}</p>
+                <div>
+                    <p className="question">{question}</p>
+                    <span className="about-card-hint">Tap to reveal</span>
+                </div>
             )}
-        </motion.div>
+        </motion.button>
     );
 };
 
