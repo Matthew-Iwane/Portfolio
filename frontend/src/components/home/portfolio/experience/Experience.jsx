@@ -26,15 +26,13 @@ const Experience = ({ images }) => {
           const name = img.split('/').pop().split('.')[0];
           return (
             <motion.div
-              className="experience-card"
+              className="experience-card chunky liftable"
               key={img}
               variants={ExperienceVariants}
               initial="initial"
               whileInView="animate"
               custom={id}
               viewport={{ once: true }}
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.9 }}
             >
               <img
                 src={img}

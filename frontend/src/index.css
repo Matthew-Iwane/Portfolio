@@ -20,8 +20,8 @@
   --surface: #ffffff;
   --surface-alt: #f7f7f8;
   --border: #e5e7eb;
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05), 0 2px 8px rgba(0, 0, 0, 0.06);
-  --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.05), 0 10px 28px rgba(0, 0, 0, 0.09);
+  --edge: #e5e5e5;        /* chunky card border + ledge */
+  --edge-hover: #f5b5b5;  /* soft red border/ledge on hover */
   --shadow-section: 0 10px 24px -14px rgba(0, 0, 0, 0.18);
 
   color: var(--text);
@@ -60,6 +60,81 @@ h1 {
   min-height: 60vh;
   display: grid;
   place-items: center;
+}
+
+/*
+ * Duolingo-style "chunky" surfaces: flat, 2px border and a solid ledge
+ * underneath (a zero-blur box-shadow, so no soft drop shadow).
+ * Hover/press use the standalone `translate` property so they compose with
+ * framer-motion's inline `transform` instead of being overridden by it.
+ */
+.chunky {
+  background-color: var(--surface);
+  border: 2px solid var(--edge);
+  border-radius: 16px;
+  box-shadow: 0 4px 0 var(--edge);
+}
+
+/* lifts on hover (non-clickable cards use this alone) */
+.liftable {
+  transition: translate 0.12s ease, box-shadow 0.12s ease, border-color 0.15s ease;
+}
+
+@media (hover: hover) {
+  .liftable:hover {
+    translate: 0 -2px;
+    border-color: var(--edge-hover);
+    box-shadow: 0 6px 0 var(--edge-hover);
+  }
+}
+
+/* clickable cards also press down into their ledge */
+.pressable {
+  cursor: pointer;
+}
+
+.pressable:active {
+  translate: 0 4px;
+  border-color: var(--edge-hover);
+  box-shadow: 0 0 0 var(--edge-hover);
+}
+
+/* Chunky buttons (View Resume, Visit Project) */
+.btn-chunky {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+
+  border: none;
+  border-radius: 14px;
+  background-color: var(--accent);
+  box-shadow: 0 4px 0 var(--accent-strong);
+
+  color: #ffffff;
+  font-family: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+
+  transition: translate 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+}
+
+@media (hover: hover) {
+  .btn-chunky:hover {
+    background-color: #f36d6d;
+    color: #ffffff;
+  }
+}
+
+.btn-chunky:active {
+  translate: 0 4px;
+  box-shadow: 0 0 0 var(--accent-strong);
+}
+
+.btn-chunky:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 /* Inline icons that replaced the old emojis */

@@ -18,7 +18,7 @@ const AboutCard = ({ question, answer }) => {
         <motion.button
             type="button"
             onClick={handleClick}
-            className={`about-card ${isFlipped ? "is-answer" : ""}`}
+            className={`about-card chunky liftable pressable ${isFlipped ? "is-answer" : ""}`}
             aria-expanded={isFlipped}
             layout
             initial={{ opacity: 0 }}

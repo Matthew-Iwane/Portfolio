@@ -25,13 +25,8 @@
     align-items: center;
     flex-direction: column;
 
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-
     overflow: hidden;
-    box-shadow: var(--shadow-sm);
-    
+
     /* Add aspect ratio to keep cards square */
     aspect-ratio: 1/1;
 }

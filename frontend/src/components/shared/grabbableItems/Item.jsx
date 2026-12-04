@@ -21,7 +21,6 @@ export const Item = ({ item }) => {
 
   return (
     <motion.div
-      whileHover={{scale:1.1}}
       variants={ItemVariants}
       initial="initial"
       whileInView="animate"

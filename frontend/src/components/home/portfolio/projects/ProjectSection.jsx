@@ -77,7 +77,7 @@ const ProjectSection = ({ data, loader }) => {
             <motion.div
               key={p.id}
               layoutId={`card-${p.id}`}
-              className="project-card"
+              className="project-card chunky liftable pressable"
               variants={cardVariants}
               initial="hidden"
               whileInView="visible"
@@ -97,7 +97,6 @@ const ProjectSection = ({ data, loader }) => {
                 opacity: selectedId === p.id ? 0 : 1,
                 pointerEvents: selectedId === p.id ? "none" : "auto",
               }}
-              whileHover={{ y: -6, transition: { duration: 0.2 } }}
             >
               <div className="card-img-wrapper">
                 <img
@@ -137,7 +136,7 @@ const ProjectSection = ({ data, loader }) => {
             <div className="card-expanded-container">
               <motion.div
                 layoutId={`card-${selectedId}`}
-                className="card-expanded"
+                className="card-expanded chunky"
                 role="dialog"
                 aria-modal="true"
                 aria-label={selectedProject.name}
@@ -192,7 +191,7 @@ const ProjectSection = ({ data, loader }) => {
                       href={selectedProject.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="expanded-link-btn"
+                      className="expanded-link-btn btn-chunky"
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0, transition: { delay: 0.3 } }}
                     >

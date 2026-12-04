@@ -12,23 +12,9 @@
     color: inherit;
     text-align: left;
 
-    background-color: var(--surface);
-    border-radius: 12px;
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--border);
-    box-shadow: var(--shadow-md);
-
-    cursor: pointer;
-
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
-
     -webkit-user-select: none;
     -ms-user-select: none;
     user-select: none;
-}
-
-.about-card:hover {
-    border-left-color: var(--accent);
 }
 
 .about-card:focus-visible {
@@ -37,8 +23,9 @@
 }
 
 .about-card.is-answer {
-    border-left-color: var(--accent);
     background-color: #fffafa;
+    border-color: var(--edge-hover);
+    box-shadow: 0 4px 0 var(--edge-hover);
 }
 
 .about-card > * {

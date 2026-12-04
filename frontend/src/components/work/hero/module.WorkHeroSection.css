@@ -32,7 +32,6 @@
 /* Accent Text Styling */
 .accent-text {
   color: var(--accent);
-  font-style: italic;
 }
 
 .work-hero-subtitle {
@@ -145,9 +144,9 @@
 /* Timeline Cards */
 .timeline-card {
   background: white;
-  border: 1px solid #e9ecef;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 2px solid var(--edge);
+  border-radius: 16px;
+  box-shadow: 0 4px 0 var(--edge);
   position: relative;
   overflow: hidden;
   width: 100%;

@@ -14,12 +14,12 @@ const workExperiences = [
     location: "Tokyo, Japan · On-site · Full Time",
     description: "Developing enterprise solutions using Salesforce platform technologies",
     learnings: "Understanding Salesforce to SAP connections using various connection methods, automating developer workflows with custom tooling, and learning about the enterprise application development lifecycle.",
-    technologies: ["Apex", "SOQL", "JavaScript", "Jest Testing", "Salesforce", "SAP S/4HANA", "SAP ECC"],
+    technologies: ["Apex", "TypeScript", "JavaScript", "Jest Testing", "Salesforce", "SAP S/4HANA", "SAP ECC"],
     highlights: [
       "Built JavaScript automation scripts for Salesforce component metadata retrieval, streamlining developer workflow",
       "Architected Salesforce-SAP S/4HANA integration handling 10,000+ SKUs using OData and SOAP APIs, reducing reconciliation from 8 hours to real-time",
-      "Testing and validating components across the Salesforce component library",
-      "Salesforce Certified Administrator and Platform Developer I",
+      "Writing Jest tests to validate components across the Salesforce component library",
+      "Salesforce Certified Administrator; studying for Platform Developer I",
     ]
   },
   {
@@ -30,7 +30,7 @@ const workExperiences = [
     location: "Remote · Full Time",
     description: "Built an AI-powered English assessment platform from scratch, delivering 500+ paid tests to Japanese professionals across 5 proficiency levels",
     learnings: "Gained deep expertise in NLP pipeline design, GPT-4o evaluation frameworks, production AI resilience patterns, and defense-in-depth access control architecture.",
-    technologies: ["Next.js", "TypeScript", "GPT-4o", "Whisper", "Supabase"],
+    technologies: ["Next.js", "TypeScript", "PWA", "GPT-4o", "Whisper", "Supabase"],
     highlights: [
       "Engineered NLP scoring pipeline using Whisper speech signals (WPM, pause analysis, ASR confidence) as objective anchors for GPT-4o evaluation",
       "Designed 3 GPT-4o evaluation frameworks with structured rubric scoring and bilingual JP/EN feedback generation",

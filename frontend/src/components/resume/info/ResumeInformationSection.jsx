@@ -61,6 +61,7 @@ const ResumeInformationSection = () => {
                         height="1274"
                         decoding="async"
                         id="resume"
+                        className="chunky"
                         initial={{ opacity: 0, scale: 0.5 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.4 }}
@@ -68,26 +69,25 @@ const ResumeInformationSection = () => {
                             once: true
                         }}
                     />
-                    <motion.a
+                    <a
                         href={active.pdf}
                         target="_blank"
                         rel="noopener noreferrer"
                         id="resume-button"
-                        whileHover={{ scale: 1.1 }}
+                        className="btn-chunky"
                     >
-                        View Resume <span><BsArrowUpRight /></span>
-                    </motion.a>
+                        View Resume <BsArrowUpRight aria-hidden="true" />
+                    </a>
                 </div>
 
                 <p id="cert-cards-desc"><span>Click</span> on a <span>certificate</span> to <span>view</span> more <span>info</span>!</p>
 
                 <div className="certification-cards-container">
                     <motion.a
-                        className="certification-card"
+                        className="certification-card chunky liftable pressable"
                         target="_blank"
                         rel="noopener noreferrer"
                         href="https://www.coursera.org/account/accomplishments/professional-cert/2YNFD9M9S8ZB"
-                        whileHover={{ scale: 1.1, border: "1px solid #000" }}
                         initial={{ opacity: 0, scale: 0.5 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.2 }}
@@ -99,11 +99,10 @@ const ResumeInformationSection = () => {
                     </motion.a>
 
                     <motion.a
-                        className="certification-card"
+                        className="certification-card chunky liftable pressable"
                         target="_blank"
                         rel="noopener noreferrer"
                         href="https://www.coursera.org/account/accomplishments/specialization/SEBLCZQMNAVV"
-                        whileHover={{ scale: 1.1, border: "1px solid #000" }}
                         initial={{ opacity: 0, scale: 0.5 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.2 }}
@@ -121,12 +120,11 @@ const ResumeInformationSection = () => {
                 <h3>Additional Certifications</h3>
                 <div className="additional-certs-container">
                     <motion.div
-                        className="additional-cert-card"
+                        className="additional-cert-card chunky liftable"
                         initial={{ opacity: 0, scale: 0.5 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.2 }}
                         viewport={{ once: true }}
-                        whileHover={{ scale: 1.1 }}
                     >
                         <img 
                             src="/images/sf_admin_logo.png" 
