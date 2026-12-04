@@ -62,6 +62,42 @@ h1 {
   place-items: center;
 }
 
+/* Inline icons that replaced the old emojis */
+.heading-icon {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  margin-left: 0.15em;
+  vertical-align: -0.1em;
+  color: var(--accent);
+}
+
+.hero-wave {
+  transform-origin: 70% 80%;
+}
+
+.heading:hover .hero-wave {
+  animation: wave 1s ease-in-out;
+}
+
+@keyframes wave {
+  0%, 100% { transform: rotate(0deg); }
+  20%, 60% { transform: rotate(16deg); }
+  40%, 80% { transform: rotate(-8deg); }
+}
+
+/* Labels in the draggable pill lists (About + Resume) */
+.reorder-item-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+}
+
+.reorder-item-icon {
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
 /* Calm infinite CSS animations (bouncing arrow, rotating emblem, etc.) */
 @media (prefers-reduced-motion: reduce) {
   html {

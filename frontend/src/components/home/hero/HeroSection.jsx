@@ -5,6 +5,7 @@ import { RxDoubleArrowDown } from "react-icons/rx";
 import { FaLinkedinIn } from "react-icons/fa";
 import { PiGithubLogoFill } from "react-icons/pi";
 import { IoMdMail } from "react-icons/io";
+import { PiHandWavingFill } from "react-icons/pi";
 
 import "./module.HeroSection.css";
 import "../../shared/module.Shared.css"
@@ -22,7 +23,7 @@ const HeroSection = () => {
       <div className="hero-container">
         <div className="heading-container">
           <div className="heading" ref={cursor.ref}>
-            <h1 className="hero-header" onMouseMove={cursor.onMouseMove}>I&#8217;m <span >Matthew</span> &#128512;</h1>
+            <h1 className="hero-header" onMouseMove={cursor.onMouseMove}>I&#8217;m <span >Matthew</span> <PiHandWavingFill aria-hidden="true" className="heading-icon hero-wave" /></h1>
             {cursor.active && (
               <img
                 src={gif}

@@ -6,6 +6,7 @@ import "./module.School.css"
 import { useState } from "react";
 import { Reorder } from "framer-motion";
 import { Item } from "../../shared/grabbableItems/Item";
+import { PiBooks } from "react-icons/pi";
 
 const initialItems = [
     "Full Stack Development", 
@@ -47,7 +48,7 @@ const School = () => {
                 </div>
 
                 <div className="related-coursework">
-                    <h2>Related Coursework &#128218;</h2>
+                    <h2>Related Coursework <PiBooks aria-hidden="true" className="heading-icon" /></h2>
                     <Reorder.Group axis="y" onReorder={setItems} values={items}>
                         {items.map((item) => (
                             <Item key={item} item={item} />

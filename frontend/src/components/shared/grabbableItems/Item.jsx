@@ -13,6 +13,9 @@ const ItemVariants = {
 }
 
 export const Item = ({ item }) => {
+  // items can be plain strings or { label, icon } objects
+  const label = typeof item === "string" ? item : item.label;
+  const Icon = typeof item === "string" ? null : item.icon;
   const y = useMotionValue(0);
   const dragControls = useDragControls();
 
@@ -28,12 +31,15 @@ export const Item = ({ item }) => {
     >
       <Reorder.Item
         value={item}
-        id={item}
+        id={label}
         style={{y }}
         dragListener={false}
         dragControls={dragControls}
       >
-        <span>{item}</span>
+        <span className="reorder-item-label">
+          {label}
+          {Icon && <Icon aria-hidden="true" className="reorder-item-icon" />}
+        </span>
         <div id="grab-svg">
           <ReorderIcon dragControls={dragControls} />
         </div>

@@ -92,8 +92,7 @@ Portfolio/
         │       └── grabbableItems/ # Reusable drag-to-reorder components
         └── assets/
             ├── *.svg             # Illustrations
-            ├── resume.png        # Resume image
-            ├── resume_pdf.pdf    # Downloadable resume
+            ├── resumes/          # Resume preview images
             ├── gifs/             # Animated GIFs (dance, look, sad)
             ├── pfp/              # Profile images, BU emblem
             ├── certifications/   # Certification badge images
@@ -212,8 +211,8 @@ Framer Motion is used extensively throughout the site:
 | `src/assets/pfp/` | Profile images, BU emblem |
 | `src/assets/certifications/` | Meta Frontend and DeepLearning.AI cert badges |
 | `src/assets/projects/` | Screenshots for 8+ portfolio projects |
-| `src/assets/resume.png` | Resume image preview |
-| `src/assets/resume_pdf.pdf` | Downloadable resume PDF |
+| `src/assets/resumes/*.webp` | Resume preview images |
+| `public/resumes/*.pdf` | Downloadable resume PDFs (stable URLs) |
 | `public/images/experience/` | 16 tech skill icons (React, AWS, Python, etc.) |
 | `public/code.png` | Favicon |
 

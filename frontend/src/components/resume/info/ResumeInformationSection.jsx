@@ -1,7 +1,11 @@
 import "./module.ResumeInformationSection.css"
-import resume from "../../../assets/resume.webp"
-import resume_pdf from "../../../assets/resume_pdf.pdf"
+import { useState } from "react";
 import { BsArrowUpRight } from "react-icons/bs";
+import { PiFileText } from "react-icons/pi";
+
+// Resume previews (PDFs live in public/resumes so their links never change)
+import resumeEn from "../../../assets/resumes/resume-en.webp"
+import shokumuKeirekisho from "../../../assets/resumes/shokumu-keirekisho.webp"
 
 // Framer Motion
 import { motion } from "framer-motion"
@@ -10,16 +14,52 @@ import { motion } from "framer-motion"
 import meta from "../../../assets/certifications/meta-cert.webp"
 import deeplearningai from "../../../assets/certifications/dlai.webp"
 
+const resumes = [
+    {
+        id: "en",
+        label: "English",
+        preview: resumeEn,
+        pdf: "/resumes/Matthew_Iwane_Resume_EN.pdf",
+        alt: "Matthew Iwane English resume",
+    },
+    {
+        id: "shokumu",
+        label: "職務経歴書",
+        preview: shokumuKeirekisho,
+        pdf: "/resumes/Matthew_Iwane_Shokumu_Keirekisho.pdf",
+        alt: "Matthew Iwane 職務経歴書 (Japanese career history)",
+    },
+];
+
 const ResumeInformationSection = () => {
+    const [activeId, setActiveId] = useState(resumes[0].id);
+    const active = resumes.find((r) => r.id === activeId);
+
     return (
         <div className="resume-page-section">
-            <h2>Resume + Certifications &#128196;</h2>
+            <h2>Resume + Certifications <PiFileText aria-hidden="true" className="heading-icon" /></h2>
             <p><span>Click</span> on a <span>certificate</span> to <span>view</span> more <span>information</span>!</p>
             <div className="resume-information-container">
                 <div className="resume-container">
+                    <div className="resume-switcher" role="tablist" aria-label="Resume version">
+                        {resumes.map((r) => (
+                            <button
+                                key={r.id}
+                                type="button"
+                                role="tab"
+                                aria-selected={r.id === activeId}
+                                onClick={() => setActiveId(r.id)}
+                            >
+                                {r.label}
+                            </button>
+                        ))}
+                    </div>
                     <motion.img
-                        src={resume}
-                        alt="Matthew Iwane resume"
+                        src={active.preview}
+                        alt={active.alt}
+                        width="900"
+                        height="1274"
+                        decoding="async"
                         id="resume"
                         initial={{ opacity: 0, scale: 0.5 }}
                         whileInView={{ opacity: 1, scale: 1 }}
@@ -29,7 +69,7 @@ const ResumeInformationSection = () => {
                         }}
                     />
                     <motion.a
-                        href={resume_pdf}
+                        href={active.pdf}
                         target="_blank"
                         rel="noopener noreferrer"
                         id="resume-button"

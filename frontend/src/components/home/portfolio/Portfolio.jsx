@@ -11,9 +11,12 @@ import "./module.Portfolio.css"
 // Framer Motion
 import { motion } from "framer-motion"
 
+// Icons
+import { PiRocketLaunch, PiLaptop } from "react-icons/pi";
+
 const tabs = [
-    { id: "projects", label: "Projects \u{1F680}" },
-    { id: "experience", label: "Experience \u{1F4BB}" },
+    { id: "projects", label: "Projects", icon: PiRocketLaunch },
+    { id: "experience", label: "Experience", icon: PiLaptop },
 ];
 
 const experienceImages = [
@@ -80,7 +83,7 @@ const Portfolio = () => {
         <div className="portfolio-section" id="portfolio-section">
             <div id="btn-text"><span id="click-text">Click</span> on a <span id="tab-text">tab below</span> to change the <span id="cards-text">cards</span></div>
             <div className="portfolio-buttons" role="tablist">
-                {tabs.map(({ id, label }) => (
+                {tabs.map(({ id, label, icon: Icon }) => (
                     <button
                         key={id}
                         type="button"
@@ -96,7 +99,7 @@ const Portfolio = () => {
                                 transition={{ type: "spring", stiffness: 500, damping: 40 }}
                             />
                         )}
-                        <span className="tab-label">{label}</span>
+                        <span className="tab-label">{label} <Icon aria-hidden="true" /></span>
                     </button>
                 ))}
             </div>

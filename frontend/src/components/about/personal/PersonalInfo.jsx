@@ -3,12 +3,13 @@ import "./module.PersonalInfo.css"
 import { useState } from "react";
 import { Reorder } from "framer-motion";
 import { Item } from "../../shared/grabbableItems/Item";
+import { PiMapPin, PiLaptop, PiLightbulb, PiCake, PiUserCircle } from "react-icons/pi";
 
 const initialItems = [
-    "Tokyo, Japan 🗾", 
-    "Software Engineer 💻", 
-    "Application Developer 💡",
-    "24 Years Old 🍰"
+    { label: "Tokyo, Japan", icon: PiMapPin },
+    { label: "Software Engineer", icon: PiLaptop },
+    { label: "Application Developer", icon: PiLightbulb },
+    { label: "24 Years Old", icon: PiCake },
 ];
 
 const PersonalInfo = () => {
@@ -17,10 +18,10 @@ const PersonalInfo = () => {
     return (
         <div className="personal-information-section">
             <div className="info-container personal-information-container">
-                <h2>Personal Information &#128173;</h2>
+                <h2>Personal Information <PiUserCircle aria-hidden="true" className="heading-icon" /></h2>
                 <Reorder.Group axis="y" onReorder={setItems} values={items}>
                     {items.map((item) => (
-                       <Item key={item} item={item} />
+                       <Item key={item.label} item={item} />
                     ))}
                 </Reorder.Group>
             </div>

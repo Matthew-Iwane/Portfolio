@@ -79,6 +79,9 @@
 /* keep the label above the sliding pill */
 .tab-label {
     position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
 }
 
 .portfolio-buttons button.tab-active {

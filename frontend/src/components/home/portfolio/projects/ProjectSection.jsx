@@ -7,6 +7,9 @@ import { useState, useEffect } from "react"
 // CSS
 import "./module.ProjectSection.css";
 
+// Icons
+import { PiX } from "react-icons/pi";
+
 // Loader
 import Loader from "../../../shared/loader/Loader";
 
@@ -144,7 +147,7 @@ const ProjectSection = ({ data, loader }) => {
                   onClick={() => setSelectedId(null)}
                   aria-label="Close"
                 >
-                  ✕
+                  <PiX aria-hidden="true" />
                 </button>
 
                 <div className="expanded-left">
