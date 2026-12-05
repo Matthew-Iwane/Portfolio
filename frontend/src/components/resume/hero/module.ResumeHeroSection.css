@@ -72,11 +72,21 @@
 
     /* --cursor-x is set from JS; transform avoids layout work on mousemove */
     transform: translate(calc(var(--cursor-x, 50vw) - 50%), -110%);
-    transition: opacity 0.2s ease;
 }
 
 .resume-heading:hover #thinking-emoji{
     opacity: 1;
+}
+
+/* instant grow on hover / shrink on press (standalone `scale` so framer's mount animation isn't overridden) */
+@media (hover: hover) {
+    .code-thinker-image:hover {
+        scale: 1.1;
+    }
+}
+
+.code-thinker-image:active {
+    scale: 0.9;
 }
 
 /* Media Queries */

@@ -5,6 +5,13 @@
     gap: 2em;
 }
 
+/* instant lift on hover (no easing) */
+@media (hover: hover) {
+    .social-links a:hover {
+        translate: 0 -10px;
+    }
+}
+
 .social-links a > * {
     width: 48px;
     height: 48px;

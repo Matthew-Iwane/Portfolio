@@ -43,30 +43,30 @@ const HeroSection = () => {
             </p>
 
             <div className="social-links">
-              <motion.a
+              <a
+                aria-label="LinkedIn"
                 href="https://www.linkedin.com/in/matthew-iwane/"
                 target="_blank"
                 rel="noopener noreferrer"
-                whileHover={{ translateY: "-10px" }}
               >
                 <FaLinkedinIn />
-              </motion.a>
+              </a>
 
-              <motion.a
+              <a
+                aria-label="GitHub"
                 href="https://github.com/Matthew-Iwane"
                 target="_blank"
                 rel="noopener noreferrer"
-                whileHover={{ translateY: "-10px" }}
               >
                 <PiGithubLogoFill />
-              </motion.a>
+              </a>
 
-              <motion.a
+              <a
+                aria-label="Email"
                 href="mailto:mattiwane.jobs@gmail.com"
-                whileHover={{ translateY: "-10px" }}
               >
                 <IoMdMail />
-              </motion.a>
+              </a>
             </div>
           </div>
         </div>
@@ -78,8 +78,6 @@ const HeroSection = () => {
           initial={{ opacity: 0, scale: 0.5 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.2 }}
-          whileHover={{ scale: 1.1 }}
-          whileTap={{ scale: 0.9 }}
         />
       </div>
 

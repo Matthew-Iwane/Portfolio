@@ -25,7 +25,7 @@ const AboutCard = ({ question, answer }) => {
             animate={{ opacity: 1 }}
             transition={{ 
                 layout: { duration: .2 }, 
-                opacity: { duration: .5 } 
+                opacity: { duration: .25 } 
             }}
         >
             {isFlipped ? (

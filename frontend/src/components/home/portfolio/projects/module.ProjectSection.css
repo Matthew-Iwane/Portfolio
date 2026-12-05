@@ -35,7 +35,6 @@
     height: 100%;
     object-fit: cover;
     display: block;
-    transition: transform 0.35s ease;
 }
 
 .project-card:hover .card-img {
@@ -123,7 +122,6 @@
     justify-content: center;
     z-index: 10;
     color: #333;
-    transition: background 0.18s;
     font-family: inherit;
 }
 

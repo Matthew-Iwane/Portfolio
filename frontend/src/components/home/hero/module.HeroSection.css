@@ -28,8 +28,10 @@
 }
 
 .heading h1{
-    font-size: 44px; 
+    font-size: 44px;
     font-weight: 600;
+    /* keep "I'm Matthew" + wave icon on one line so the hover GIF stays anchored */
+    white-space: nowrap;
 }
 
 .heading h1 span {
@@ -89,11 +91,21 @@
 
     /* --cursor-x is set from JS; transform avoids layout work on mousemove */
     transform: translate(calc(var(--cursor-x, 50vw) - 50%), -120%);
-    transition: opacity 0.2s ease;
 }
 
 .heading:hover #dancing-marshmallow-gif{
     opacity: 1;
+}
+
+/* instant grow on hover / shrink on press (standalone `scale` so framer's mount animation isn't overridden) */
+@media (hover: hover) {
+    .hero-image:hover {
+        scale: 1.1;
+    }
+}
+
+.hero-image:active {
+    scale: 0.9;
 }
 
 /* Media Queries */

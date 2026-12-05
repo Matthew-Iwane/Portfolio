@@ -20,8 +20,10 @@
   --surface: #ffffff;
   --surface-alt: #f7f7f8;
   --border: #e5e7eb;
+  --blue: #646cff;                        /* active nav link + home tab pill */
+  --blue-soft: rgba(100, 108, 255, 0.08);
   --edge: #e5e5e5;        /* chunky card border + ledge */
-  --edge-hover: #f5b5b5;  /* soft red border/ledge on hover */
+  --edge-hover: #1f1f1f;  /* dark border/ledge on hover + press */
   --shadow-section: 0 10px 24px -14px rgba(0, 0, 0, 0.18);
 
   color: var(--text);
@@ -65,7 +67,7 @@ h1 {
 /*
  * Duolingo-style "chunky" surfaces: flat, 2px border and a solid ledge
  * underneath (a zero-blur box-shadow, so no soft drop shadow).
- * Hover/press use the standalone `translate` property so they compose with
+ * Hover/press are instant (no transitions) and use the standalone `translate` property so they compose with
  * framer-motion's inline `transform` instead of being overridden by it.
  */
 .chunky {
@@ -77,7 +79,6 @@ h1 {
 
 /* lifts on hover (non-clickable cards use this alone) */
 .liftable {
-  transition: translate 0.12s ease, box-shadow 0.12s ease, border-color 0.15s ease;
 }
 
 @media (hover: hover) {
@@ -116,8 +117,6 @@ h1 {
   font-weight: 700;
   text-decoration: none;
   cursor: pointer;
-
-  transition: translate 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
 }
 
 @media (hover: hover) {

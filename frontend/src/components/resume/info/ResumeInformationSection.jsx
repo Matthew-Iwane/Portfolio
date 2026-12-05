@@ -64,7 +64,7 @@ const ResumeInformationSection = () => {
                         className="chunky"
                         initial={{ opacity: 0, scale: 0.5 }}
                         whileInView={{ opacity: 1, scale: 1 }}
-                        transition={{ duration: 0.4 }}
+                        transition={{ duration: 0.25 }}
                         viewport={{
                             once: true
                         }}

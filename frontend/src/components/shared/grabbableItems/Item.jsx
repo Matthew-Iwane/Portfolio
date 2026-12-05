@@ -4,11 +4,12 @@ import { ReorderIcon } from "./Icon";
 const ItemVariants = {
   initial: {
     opacity: 0,
-    y: 100,
+    y: 24,
   },
   animate: {
     opacity: 1,
     y: 0,
+    transition: { duration: 0.25, ease: "easeOut" },
   }
 }
 

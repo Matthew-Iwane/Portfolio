@@ -59,12 +59,10 @@
 
     padding: 0.3em 1em;
     border-radius: 999px;
-
-    transition: color 0.2s ease;
 }
 
 .portfolio-buttons button:focus-visible {
-    outline: 2px solid var(--accent);
+    outline: 2px solid var(--blue);
     outline-offset: 2px;
 }
 
@@ -72,8 +70,8 @@
     position: absolute;
     inset: 0;
     border-radius: inherit;
-    background-color: var(--accent-soft);
-    border: 1px solid var(--accent);
+    background-color: var(--blue-soft);
+    border: 1px solid var(--blue);
 }
 
 /* keep the label above the sliding pill */
@@ -85,7 +83,7 @@
 }
 
 .portfolio-buttons button.tab-active {
-    color: var(--accent-strong);
+    color: var(--blue);
     font-weight: 500;
 }
 

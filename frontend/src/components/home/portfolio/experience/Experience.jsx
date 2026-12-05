@@ -7,13 +7,15 @@ import { motion } from "framer-motion"
 const ExperienceVariants = {
   initial:{
     opacity: 0,
-    y: 100,
+    y: 24,
   },
   animate: (index) => ({
     opacity: 1,
     y: 0,
     transition: {
-      delay: 0.05 * index
+      delay: 0.025 * index,
+      duration: 0.25,
+      ease: "easeOut",
     }
   })
 }

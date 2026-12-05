@@ -43,8 +43,6 @@
     background-color: var(--surface);
     box-shadow: 0 4px 0 var(--edge);
 
-    transition: translate 0.12s ease, box-shadow 0.12s ease, border-color 0.15s ease;
-
     -webkit-user-select: none;
     -ms-user-select: none;
     user-select: none;

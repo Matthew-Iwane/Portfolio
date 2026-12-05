@@ -24,8 +24,8 @@
 
 .about-card.is-answer {
     background-color: #fffafa;
-    border-color: var(--edge-hover);
-    box-shadow: 0 4px 0 var(--edge-hover);
+    border-color: #f5b5b5;
+    box-shadow: 0 4px 0 #f5b5b5;
 }
 
 .about-card > * {

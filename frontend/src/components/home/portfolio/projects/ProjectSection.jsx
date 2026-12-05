@@ -36,13 +36,13 @@ const getImageSrc = {
 }
 
 const cardVariants = {
-  hidden: { opacity: 0, y: 40 },
+  hidden: { opacity: 0, y: 24 },
   visible: (index) => ({
     opacity: 1,
     y: 0,
     transition: {
-      delay: 0.08 * index,
-      duration: 0.45,
+      delay: 0.04 * index,
+      duration: 0.25,
       ease: "easeOut",
     },
   }),
@@ -161,7 +161,7 @@ const ProjectSection = ({ data, loader }) => {
                   <motion.h2
                     className="expanded-title"
                     initial={{ opacity: 0, y: 8 }}
-                    animate={{ opacity: 1, y: 0, transition: { delay: 0.15 } }}
+                    animate={{ opacity: 1, y: 0, transition: { delay: 0.06 } }}
                   >
                     {selectedProject.name}
                   </motion.h2>
@@ -170,7 +170,7 @@ const ProjectSection = ({ data, loader }) => {
                     <motion.p
                       className="expanded-description"
                       initial={{ opacity: 0 }}
-                      animate={{ opacity: 1, transition: { delay: 0.2 } }}
+                      animate={{ opacity: 1, transition: { delay: 0.08 } }}
                     >
                       {selectedProject.description}
                     </motion.p>
@@ -179,7 +179,7 @@ const ProjectSection = ({ data, loader }) => {
                   <motion.div
                     className="expanded-tags"
                     initial={{ opacity: 0 }}
-                    animate={{ opacity: 1, transition: { delay: 0.22 } }}
+                    animate={{ opacity: 1, transition: { delay: 0.1 } }}
                   >
                     {selectedProject.tools?.map((tool, i) => (
                       <span key={i} className="tag">{tool}</span>
@@ -193,7 +193,7 @@ const ProjectSection = ({ data, loader }) => {
                       rel="noopener noreferrer"
                       className="expanded-link-btn btn-chunky"
                       initial={{ opacity: 0, y: 10 }}
-                      animate={{ opacity: 1, y: 0, transition: { delay: 0.3 } }}
+                      animate={{ opacity: 1, y: 0, transition: { delay: 0.12 } }}
                     >
                       Visit Project →
                     </motion.a>

@@ -125,11 +125,11 @@ const WorkHeroSection = () => {
             <motion.div
               key={experience.id}
               className={`timeline-item ${index % 2 === 0 ? 'left' : 'right'}`}
-              initial={{ opacity: 0, y: 50 }}
+              initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ 
-                duration: 0.6,
-                delay: index * 0.1,
+                duration: 0.3,
+                delay: index * 0.04,
                 ease: "easeOut"
               }}
               viewport={{ once: true, margin: "-100px" }}
@@ -138,7 +138,7 @@ const WorkHeroSection = () => {
               <motion.div 
                 className="timeline-node"
                 whileInView={{ scale: [0, 1.2, 1] }}
-                transition={{ duration: 0.5 }}
+                transition={{ duration: 0.3 }}
                 viewport={{ once: true }}
               >
                 <div className="node-inner" />
@@ -184,7 +184,7 @@ const WorkHeroSection = () => {
                         className="highlight-item"
                         initial={{ opacity: 0, x: -20 }}
                         whileInView={{ opacity: 1, x: 0 }}
-                        transition={{ delay: idx * 0.1 }}
+                        transition={{ delay: idx * 0.04, duration: 0.25, ease: "easeOut" }}
                         viewport={{ once: true }}
                       >
                         <span className="highlight-marker" />
@@ -202,7 +202,7 @@ const WorkHeroSection = () => {
             className="timeline-end"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
-            transition={{ duration: 0.5 }}
+            transition={{ duration: 0.3 }}
             viewport={{ once: true }}
           >
             <p><em>The journey continues...</em></p>
